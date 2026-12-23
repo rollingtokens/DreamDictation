@@ -1,0 +1,560 @@
+{
+  "units": [
+    {
+      "id": "unit-1",
+      "name": "第一单元",
+      "order": 1,
+      "words": [
+        {
+          "text": "一",
+          "is_bold": true,
+          "phonetic": "yī"
+        },
+        {
+          "text": "二",
+          "is_bold": true,
+          "phonetic": "èr"
+        },
+        {
+          "text": "三",
+          "is_bold": true,
+          "phonetic": "sān"
+        },
+        {
+          "text": "上",
+          "is_bold": true,
+          "phonetic": "shàng"
+        },
+        {
+          "text": "口",
+          "is_bold": true,
+          "phonetic": "kǒu"
+        },
+        {
+          "text": "耳",
+          "is_bold": true,
+          "phonetic": "ěr"
+        },
+        {
+          "text": "目",
+          "is_bold": true,
+          "phonetic": "mù"
+        },
+        {
+          "text": "手",
+          "is_bold": true,
+          "phonetic": "shǒu"
+        },
+        {
+          "text": "日",
+          "is_bold": true,
+          "phonetic": "rì"
+        },
+        {
+          "text": "火",
+          "is_bold": true,
+          "phonetic": "huǒ"
+        },
+        {
+          "text": "田",
+          "is_bold": true,
+          "phonetic": "tián"
+        },
+        {
+          "text": "禾",
+          "is_bold": true,
+          "phonetic": "hé"
+        },
+        {
+          "text": "六",
+          "is_bold": true,
+          "phonetic": "liù"
+        },
+        {
+          "text": "七",
+          "is_bold": true,
+          "phonetic": "qī"
+        },
+        {
+          "text": "八",
+          "is_bold": true,
+          "phonetic": "bā"
+        },
+        {
+          "text": "十",
+          "is_bold": true,
+          "phonetic": "shí"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "name": "第二单元",
+      "order": 2,
+      "words": [
+        {
+          "text": "九",
+          "is_bold": true,
+          "phonetic": "jiǔ"
+        },
+        {
+          "text": "王",
+          "is_bold": true,
+          "phonetic": "wáng"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "name": "第三单元",
+      "order": 3,
+      "words": [
+        {
+          "text": "午",
+          "is_bold": true,
+          "phonetic": "wǔ"
+        },
+        {
+          "text": "下",
+          "is_bold": true,
+          "phonetic": "xià"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "name": "第四单元",
+      "order": 4,
+      "words": [
+        {
+          "text": "个",
+          "is_bold": true,
+          "phonetic": "gè"
+        },
+        {
+          "text": "去",
+          "is_bold": true,
+          "phonetic": "qù"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "name": "第五单元",
+      "order": 5,
+      "words": [
+        {
+          "text": "了",
+          "is_bold": true,
+          "phonetic": "le"
+        },
+        {
+          "text": "子",
+          "is_bold": true,
+          "phonetic": "zǐ"
+        },
+        {
+          "text": "大",
+          "is_bold": true,
+          "phonetic": "dà"
+        },
+        {
+          "text": "人",
+          "is_bold": true,
+          "phonetic": "rén"
+        },
+        {
+          "text": "可",
+          "is_bold": true,
+          "phonetic": "kě"
+        },
+        {
+          "text": "叶",
+          "is_bold": true,
+          "phonetic": "yè"
+        },
+        {
+          "text": "东",
+          "is_bold": true,
+          "phonetic": "dōng"
+        },
+        {
+          "text": "西",
+          "is_bold": true,
+          "phonetic": "xī"
+        },
+        {
+          "text": "竹",
+          "is_bold": true,
+          "phonetic": "zhú"
+        },
+        {
+          "text": "马",
+          "is_bold": true,
+          "phonetic": "mǎ"
+        },
+        {
+          "text": "牙",
+          "is_bold": true,
+          "phonetic": "yá"
+        },
+        {
+          "text": "用",
+          "is_bold": true,
+          "phonetic": "yòng"
+        },
+        {
+          "text": "几",
+          "is_bold": true,
+          "phonetic": "jǐ"
+        },
+        {
+          "text": "四",
+          "is_bold": true,
+          "phonetic": "sì"
+        },
+        {
+          "text": "小",
+          "is_bold": true,
+          "phonetic": "xiǎo"
+        },
+        {
+          "text": "鸟",
+          "is_bold": true,
+          "phonetic": "niǎo"
+        },
+        {
+          "text": "是",
+          "is_bold": true,
+          "phonetic": "shì"
+        },
+        {
+          "text": "天",
+          "is_bold": true,
+          "phonetic": "tiān"
+        },
+        {
+          "text": "女",
+          "is_bold": true,
+          "phonetic": "nǚ"
+        },
+        {
+          "text": "开",
+          "is_bold": true,
+          "phonetic": "kāi"
+        },
+        {
+          "text": "关",
+          "is_bold": true,
+          "phonetic": "guān"
+        },
+        {
+          "text": "先",
+          "is_bold": true,
+          "phonetic": "xiān"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "name": "第六单元",
+      "order": 6,
+      "words": [
+        {
+          "text": "云",
+          "is_bold": true,
+          "phonetic": "yún"
+        },
+        {
+          "text": "雨",
+          "is_bold": true,
+          "phonetic": "yǔ"
+        },
+        {
+          "text": "虫",
+          "is_bold": true,
+          "phonetic": "chóng"
+        },
+        {
+          "text": "山",
+          "is_bold": true,
+          "phonetic": "shān"
+        },
+        {
+          "text": "水",
+          "is_bold": true,
+          "phonetic": "shuǐ"
+        },
+        {
+          "text": "力",
+          "is_bold": true,
+          "phonetic": "lì"
+        },
+        {
+          "text": "男",
+          "is_bold": true,
+          "phonetic": "nán"
+        },
+        {
+          "text": "土",
+          "is_bold": true,
+          "phonetic": "tǔ"
+        },
+        {
+          "text": "木",
+          "is_bold": true,
+          "phonetic": "mù"
+        },
+        {
+          "text": "心",
+          "is_bold": true,
+          "phonetic": "xīn"
+        },
+        {
+          "text": "尺",
+          "is_bold": true,
+          "phonetic": "chǐ"
+        },
+        {
+          "text": "本",
+          "is_bold": true,
+          "phonetic": "běn"
+        },
+        {
+          "text": "刀",
+          "is_bold": true,
+          "phonetic": "dāo"
+        },
+        {
+          "text": "不",
+          "is_bold": true,
+          "phonetic": "bù"
+        },
+        {
+          "text": "少",
+          "is_bold": true,
+          "phonetic": "shǎo"
+        },
+        {
+          "text": "中",
+          "is_bold": true,
+          "phonetic": "zhōng"
+        },
+        {
+          "text": "五",
+          "is_bold": true,
+          "phonetic": "wǔ"
+        },
+        {
+          "text": "风",
+          "is_bold": true,
+          "phonetic": "fēng"
+        },
+        {
+          "text": "立",
+          "is_bold": true,
+          "phonetic": "lì"
+        },
+        {
+          "text": "正",
+          "is_bold": true,
+          "phonetic": "zhèng"
+        },
+        {
+          "text": "工",
+          "is_bold": true,
+          "phonetic": "gōng"
+        },
+        {
+          "text": "厂",
+          "is_bold": true,
+          "phonetic": "chǎng"
+        },
+        {
+          "text": "门",
+          "is_bold": true,
+          "phonetic": "mén"
+        },
+        {
+          "text": "卫",
+          "is_bold": true,
+          "phonetic": "wèi"
+        }
+      ]
+    },
+    {
+      "id": "unit-7",
+      "name": "第七单元",
+      "order": 7,
+      "words": [
+        {
+          "text": "月",
+          "is_bold": true,
+          "phonetic": "yuè"
+        },
+        {
+          "text": "儿",
+          "is_bold": true,
+          "phonetic": "ér"
+        },
+        {
+          "text": "头",
+          "is_bold": true,
+          "phonetic": "tóu"
+        },
+        {
+          "text": "里",
+          "is_bold": true,
+          "phonetic": "lǐ"
+        },
+        {
+          "text": "见",
+          "is_bold": true,
+          "phonetic": "jiàn"
+        },
+        {
+          "text": "在",
+          "is_bold": true,
+          "phonetic": "zài"
+        },
+        {
+          "text": "我",
+          "is_bold": true,
+          "phonetic": "wǒ"
+        },
+        {
+          "text": "左",
+          "is_bold": true,
+          "phonetic": "zuǒ"
+        },
+        {
+          "text": "右",
+          "is_bold": true,
+          "phonetic": "yòu"
+        },
+        {
+          "text": "和",
+          "is_bold": true,
+          "phonetic": "hé"
+        },
+        {
+          "text": "也",
+          "is_bold": true,
+          "phonetic": "yě"
+        },
+        {
+          "text": "又",
+          "is_bold": true,
+          "phonetic": "yòu"
+        },
+        {
+          "text": "才",
+          "is_bold": true,
+          "phonetic": "cái"
+        },
+        {
+          "text": "爸",
+          "is_bold": true,
+          "phonetic": "bà"
+        },
+        {
+          "text": "妈",
+          "is_bold": true,
+          "phonetic": "mā"
+        }
+      ]
+    },
+    {
+      "id": "unit-8",
+      "name": "第八单元",
+      "order": 8,
+      "words": [
+        {
+          "text": "比",
+          "is_bold": true,
+          "phonetic": "bǐ"
+        },
+        {
+          "text": "巴",
+          "is_bold": true,
+          "phonetic": "bā"
+        },
+        {
+          "text": "长",
+          "is_bold": true,
+          "phonetic": "cháng"
+        },
+        {
+          "text": "公",
+          "is_bold": true,
+          "phonetic": "gōng"
+        },
+        {
+          "text": "只",
+          "is_bold": true,
+          "phonetic": "zhī"
+        },
+        {
+          "text": "多",
+          "is_bold": true,
+          "phonetic": "duō"
+        },
+        {
+          "text": "办",
+          "is_bold": true,
+          "phonetic": "bàn"
+        },
+        {
+          "text": "石",
+          "is_bold": true,
+          "phonetic": "shí"
+        },
+        {
+          "text": "出",
+          "is_bold": true,
+          "phonetic": "chū"
+        },
+        {
+          "text": "来",
+          "is_bold": true,
+          "phonetic": "lái"
+        },
+        {
+          "text": "半",
+          "is_bold": true,
+          "phonetic": "bàn"
+        },
+        {
+          "text": "你",
+          "is_bold": true,
+          "phonetic": "nǐ"
+        },
+        {
+          "text": "有",
+          "is_bold": true,
+          "phonetic": "yǒu"
+        },
+        {
+          "text": "牛",
+          "is_bold": true,
+          "phonetic": "niú"
+        },
+        {
+          "text": "羊",
+          "is_bold": true,
+          "phonetic": "yáng"
+        },
+        {
+          "text": "爪",
+          "is_bold": true,
+          "phonetic": "zhuǎ"
+        },
+        {
+          "text": "白",
+          "is_bold": true,
+          "phonetic": "bái"
+        }
+      ]
+    }
+  ]
+}

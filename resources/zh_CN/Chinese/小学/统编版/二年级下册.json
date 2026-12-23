@@ -1,0 +1,2510 @@
+{
+  "units": [
+    {
+      "id": "unit-1",
+      "name": "第一单元",
+      "order": 1,
+      "words": [
+        {
+          "text": "诗",
+          "is_bold": true,
+          "phonetic": "shī"
+        },
+        {
+          "text": "碧",
+          "is_bold": true,
+          "phonetic": "bì"
+        },
+        {
+          "text": "妆",
+          "is_bold": true,
+          "phonetic": "zhuāng"
+        },
+        {
+          "text": "绿",
+          "is_bold": true,
+          "phonetic": "lǜ"
+        },
+        {
+          "text": "丝",
+          "is_bold": true,
+          "phonetic": "sī"
+        },
+        {
+          "text": "剪",
+          "is_bold": true,
+          "phonetic": "jiǎn"
+        },
+        {
+          "text": "童",
+          "is_bold": true,
+          "phonetic": "tóng"
+        },
+        {
+          "text": "归",
+          "is_bold": true,
+          "phonetic": "guī"
+        },
+        {
+          "text": "冲",
+          "is_bold": true,
+          "phonetic": "chōng"
+        },
+        {
+          "text": "寻",
+          "is_bold": true,
+          "phonetic": "xún"
+        },
+        {
+          "text": "眉",
+          "is_bold": true,
+          "phonetic": "méi"
+        },
+        {
+          "text": "吐",
+          "is_bold": true,
+          "phonetic": "tǔ"
+        },
+        {
+          "text": "闻",
+          "is_bold": true,
+          "phonetic": "wén"
+        },
+        {
+          "text": "柳",
+          "is_bold": true,
+          "phonetic": "liǔ"
+        },
+        {
+          "text": "荡",
+          "is_bold": true,
+          "phonetic": "dàng"
+        },
+        {
+          "text": "桃",
+          "is_bold": true,
+          "phonetic": "táo"
+        },
+        {
+          "text": "春天",
+          "is_bold": false,
+          "phonetic": "chūn tiān"
+        },
+        {
+          "text": "寻找",
+          "is_bold": false,
+          "phonetic": "xún zhǎo"
+        },
+        {
+          "text": "眉毛",
+          "is_bold": false,
+          "phonetic": "méi mao"
+        },
+        {
+          "text": "野花",
+          "is_bold": false,
+          "phonetic": "yě huā"
+        },
+        {
+          "text": "柳枝",
+          "is_bold": false,
+          "phonetic": "liǔ zhī"
+        },
+        {
+          "text": "桃花",
+          "is_bold": false,
+          "phonetic": "táo huā"
+        },
+        {
+          "text": "鲜",
+          "is_bold": true,
+          "phonetic": "xiān"
+        },
+        {
+          "text": "原",
+          "is_bold": true,
+          "phonetic": "yuán"
+        },
+        {
+          "text": "叔",
+          "is_bold": true,
+          "phonetic": "shū"
+        },
+        {
+          "text": "通",
+          "is_bold": true,
+          "phonetic": "tōng"
+        },
+        {
+          "text": "巧",
+          "is_bold": true,
+          "phonetic": "qiǎo"
+        },
+        {
+          "text": "惊",
+          "is_bold": true,
+          "phonetic": "jīng"
+        },
+        {
+          "text": "礼",
+          "is_bold": true,
+          "phonetic": "lǐ"
+        },
+        {
+          "text": "鲜花",
+          "is_bold": false,
+          "phonetic": "xiān huā"
+        },
+        {
+          "text": "先生",
+          "is_bold": false,
+          "phonetic": "xiān sheng"
+        },
+        {
+          "text": "原来",
+          "is_bold": false,
+          "phonetic": "yuán lái"
+        },
+        {
+          "text": "大叔",
+          "is_bold": false,
+          "phonetic": "dà shū"
+        },
+        {
+          "text": "太太",
+          "is_bold": false,
+          "phonetic": "tài tai"
+        },
+        {
+          "text": "做客",
+          "is_bold": false,
+          "phonetic": "zuò kè"
+        },
+        {
+          "text": "正巧",
+          "is_bold": false,
+          "phonetic": "zhèng qiǎo"
+        },
+        {
+          "text": "惊奇",
+          "is_bold": false,
+          "phonetic": "jīng qí"
+        },
+        {
+          "text": "快活",
+          "is_bold": false,
+          "phonetic": "kuài huó"
+        },
+        {
+          "text": "美好",
+          "is_bold": false,
+          "phonetic": "měi hǎo"
+        },
+        {
+          "text": "礼物",
+          "is_bold": false,
+          "phonetic": "lǐ wù"
+        },
+        {
+          "text": "邓",
+          "is_bold": true,
+          "phonetic": "dèng"
+        },
+        {
+          "text": "植",
+          "is_bold": true,
+          "phonetic": "zhí"
+        },
+        {
+          "text": "格",
+          "is_bold": true,
+          "phonetic": "gé"
+        },
+        {
+          "text": "引",
+          "is_bold": true,
+          "phonetic": "yǐn"
+        },
+        {
+          "text": "注",
+          "is_bold": true,
+          "phonetic": "zhù"
+        },
+        {
+          "text": "满",
+          "is_bold": true,
+          "phonetic": "mǎn"
+        },
+        {
+          "text": "植树",
+          "is_bold": false,
+          "phonetic": "zhí shù"
+        },
+        {
+          "text": "碧空如洗",
+          "is_bold": false,
+          "phonetic": "bì kōng rú xǐ"
+        },
+        {
+          "text": "万里无云",
+          "is_bold": false,
+          "phonetic": "wàn lǐ wú yún"
+        },
+        {
+          "text": "格外",
+          "is_bold": false,
+          "phonetic": "gé wài"
+        },
+        {
+          "text": "引人注目",
+          "is_bold": false,
+          "phonetic": "yǐn rén zhù mù"
+        },
+        {
+          "text": "休息",
+          "is_bold": false,
+          "phonetic": "xiū xi"
+        },
+        {
+          "text": "小心",
+          "is_bold": false,
+          "phonetic": "xiǎo xīn"
+        },
+        {
+          "text": "笔直",
+          "is_bold": false,
+          "phonetic": "bǐ zhí"
+        },
+        {
+          "text": "剧",
+          "is_bold": true,
+          "phonetic": "jù"
+        },
+        {
+          "text": "场",
+          "is_bold": true,
+          "phonetic": "chǎng"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "name": "第二单元",
+      "order": 2,
+      "words": [
+        {
+          "text": "雷",
+          "is_bold": true,
+          "phonetic": "léi"
+        },
+        {
+          "text": "锋",
+          "is_bold": true,
+          "phonetic": "fēng"
+        },
+        {
+          "text": "昨",
+          "is_bold": true,
+          "phonetic": "zuó"
+        },
+        {
+          "text": "背",
+          "is_bold": true,
+          "phonetic": "bēi"
+        },
+        {
+          "text": "洒",
+          "is_bold": true,
+          "phonetic": "sǎ"
+        },
+        {
+          "text": "汗",
+          "is_bold": true,
+          "phonetic": "hàn"
+        },
+        {
+          "text": "温",
+          "is_bold": true,
+          "phonetic": "wēn"
+        },
+        {
+          "text": "暖",
+          "is_bold": true,
+          "phonetic": "nuǎn"
+        },
+        {
+          "text": "雷锋",
+          "is_bold": false,
+          "phonetic": "léi fēng"
+        },
+        {
+          "text": "叔叔",
+          "is_bold": false,
+          "phonetic": "shū shu"
+        },
+        {
+          "text": "昨天",
+          "is_bold": false,
+          "phonetic": "zuó tiān"
+        },
+        {
+          "text": "温暖",
+          "is_bold": false,
+          "phonetic": "wēn nuǎn"
+        },
+        {
+          "text": "爱心",
+          "is_bold": false,
+          "phonetic": "ài xīn"
+        },
+        {
+          "text": "桌",
+          "is_bold": true,
+          "phonetic": "zhuō"
+        },
+        {
+          "text": "尝",
+          "is_bold": true,
+          "phonetic": "cháng"
+        },
+        {
+          "text": "买",
+          "is_bold": true,
+          "phonetic": "mǎi"
+        },
+        {
+          "text": "具",
+          "is_bold": true,
+          "phonetic": "jù"
+        },
+        {
+          "text": "甘",
+          "is_bold": true,
+          "phonetic": "gān"
+        },
+        {
+          "text": "汁",
+          "is_bold": true,
+          "phonetic": "zhī"
+        },
+        {
+          "text": "甜",
+          "is_bold": true,
+          "phonetic": "tián"
+        },
+        {
+          "text": "菜",
+          "is_bold": true,
+          "phonetic": "cài"
+        },
+        {
+          "text": "劳",
+          "is_bold": true,
+          "phonetic": "láo"
+        },
+        {
+          "text": "应",
+          "is_bold": true,
+          "phonetic": "yīng"
+        },
+        {
+          "text": "好奇",
+          "is_bold": false,
+          "phonetic": "hào qí"
+        },
+        {
+          "text": "也许",
+          "is_bold": false,
+          "phonetic": "yě xǔ"
+        },
+        {
+          "text": "桌子",
+          "is_bold": false,
+          "phonetic": "zhuō zi"
+        },
+        {
+          "text": "平时",
+          "is_bold": false,
+          "phonetic": "píng shí"
+        },
+        {
+          "text": "难道",
+          "is_bold": false,
+          "phonetic": "nán dào"
+        },
+        {
+          "text": "平常",
+          "is_bold": false,
+          "phonetic": "píng cháng"
+        },
+        {
+          "text": "农民",
+          "is_bold": false,
+          "phonetic": "nóng mín"
+        },
+        {
+          "text": "加工",
+          "is_bold": false,
+          "phonetic": "jiā gōng"
+        },
+        {
+          "text": "农具",
+          "is_bold": false,
+          "phonetic": "nóng jù"
+        },
+        {
+          "text": "甜菜",
+          "is_bold": false,
+          "phonetic": "tián cài"
+        },
+        {
+          "text": "工具",
+          "is_bold": false,
+          "phonetic": "gōng jù"
+        },
+        {
+          "text": "劳动",
+          "is_bold": false,
+          "phonetic": "láo dòng"
+        },
+        {
+          "text": "经过",
+          "is_bold": false,
+          "phonetic": "jīng guò"
+        },
+        {
+          "text": "应该",
+          "is_bold": false,
+          "phonetic": "yīng gāi"
+        },
+        {
+          "text": "弱",
+          "is_bold": true,
+          "phonetic": "ruò"
+        },
+        {
+          "text": "周",
+          "is_bold": true,
+          "phonetic": "zhōu"
+        },
+        {
+          "text": "末",
+          "is_bold": true,
+          "phonetic": "mò"
+        },
+        {
+          "text": "母",
+          "is_bold": true,
+          "phonetic": "mǔ"
+        },
+        {
+          "text": "吸",
+          "is_bold": true,
+          "phonetic": "xī"
+        },
+        {
+          "text": "芬",
+          "is_bold": true,
+          "phonetic": "fēn"
+        },
+        {
+          "text": "芳",
+          "is_bold": true,
+          "phonetic": "fāng"
+        },
+        {
+          "text": "递",
+          "is_bold": true,
+          "phonetic": "dì"
+        },
+        {
+          "text": "勇",
+          "is_bold": true,
+          "phonetic": "yǒng"
+        },
+        {
+          "text": "敢",
+          "is_bold": true,
+          "phonetic": "gǎn"
+        },
+        {
+          "text": "弱小",
+          "is_bold": false,
+          "phonetic": "ruò xiǎo"
+        },
+        {
+          "text": "周末",
+          "is_bold": false,
+          "phonetic": "zhōu mò"
+        },
+        {
+          "text": "父母",
+          "is_bold": false,
+          "phonetic": "fù mǔ"
+        },
+        {
+          "text": "吸引",
+          "is_bold": false,
+          "phonetic": "xī yǐn"
+        },
+        {
+          "text": "芬芳",
+          "is_bold": false,
+          "phonetic": "fēn fāng"
+        },
+        {
+          "text": "背包",
+          "is_bold": false,
+          "phonetic": "bēi bāo"
+        },
+        {
+          "text": "雨衣",
+          "is_bold": false,
+          "phonetic": "yǔ yī"
+        },
+        {
+          "text": "为什么",
+          "is_bold": false,
+          "phonetic": "wèi shén me"
+        },
+        {
+          "text": "勇敢",
+          "is_bold": false,
+          "phonetic": "yǒng gǎn"
+        },
+        {
+          "text": "程",
+          "is_bold": true,
+          "phonetic": "chéng"
+        },
+        {
+          "text": "术",
+          "is_bold": true,
+          "phonetic": "shù"
+        },
+        {
+          "text": "服",
+          "is_bold": true,
+          "phonetic": "fú"
+        },
+        {
+          "text": "务",
+          "is_bold": true,
+          "phonetic": "wù"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "name": "第三单元",
+      "order": 3,
+      "words": [
+        {
+          "text": "神",
+          "is_bold": true,
+          "phonetic": "shén"
+        },
+        {
+          "text": "州",
+          "is_bold": true,
+          "phonetic": "zhōu"
+        },
+        {
+          "text": "华",
+          "is_bold": true,
+          "phonetic": "huá"
+        },
+        {
+          "text": "各",
+          "is_bold": true,
+          "phonetic": "gè"
+        },
+        {
+          "text": "族",
+          "is_bold": true,
+          "phonetic": "zú"
+        },
+        {
+          "text": "情",
+          "is_bold": true,
+          "phonetic": "qíng"
+        },
+        {
+          "text": "谊",
+          "is_bold": true,
+          "phonetic": "yì"
+        },
+        {
+          "text": "齐",
+          "is_bold": true,
+          "phonetic": "qí"
+        },
+        {
+          "text": "神州",
+          "is_bold": false,
+          "phonetic": "shén zhōu"
+        },
+        {
+          "text": "中华",
+          "is_bold": false,
+          "phonetic": "zhōng huá"
+        },
+        {
+          "text": "山川",
+          "is_bold": false,
+          "phonetic": "shān chuān"
+        },
+        {
+          "text": "长江",
+          "is_bold": false,
+          "phonetic": "cháng jiāng"
+        },
+        {
+          "text": "长城",
+          "is_bold": false,
+          "phonetic": "cháng chéng"
+        },
+        {
+          "text": "民族",
+          "is_bold": false,
+          "phonetic": "mín zú"
+        },
+        {
+          "text": "情谊",
+          "is_bold": false,
+          "phonetic": "qíng yì"
+        },
+        {
+          "text": "传",
+          "is_bold": true,
+          "phonetic": "chuán"
+        },
+        {
+          "text": "统",
+          "is_bold": true,
+          "phonetic": "tǒng"
+        },
+        {
+          "text": "贴",
+          "is_bold": true,
+          "phonetic": "tiē"
+        },
+        {
+          "text": "街",
+          "is_bold": true,
+          "phonetic": "jiē"
+        },
+        {
+          "text": "扫",
+          "is_bold": true,
+          "phonetic": "sǎo"
+        },
+        {
+          "text": "龙",
+          "is_bold": true,
+          "phonetic": "lóng"
+        },
+        {
+          "text": "艾",
+          "is_bold": true,
+          "phonetic": "ài"
+        },
+        {
+          "text": "全",
+          "is_bold": true,
+          "phonetic": "quán"
+        },
+        {
+          "text": "团",
+          "is_bold": true,
+          "phonetic": "tuán"
+        },
+        {
+          "text": "真",
+          "is_bold": true,
+          "phonetic": "zhēn"
+        },
+        {
+          "text": "传统",
+          "is_bold": false,
+          "phonetic": "chuán tǒng"
+        },
+        {
+          "text": "节日",
+          "is_bold": false,
+          "phonetic": "jié rì"
+        },
+        {
+          "text": "春节",
+          "is_bold": false,
+          "phonetic": "chūn jié"
+        },
+        {
+          "text": "花灯",
+          "is_bold": false,
+          "phonetic": "huā dēng"
+        },
+        {
+          "text": "清明节",
+          "is_bold": false,
+          "phonetic": "qīng míng jié"
+        },
+        {
+          "text": "先人",
+          "is_bold": false,
+          "phonetic": "xiān rén"
+        },
+        {
+          "text": "龙舟",
+          "is_bold": false,
+          "phonetic": "lóng zhōu"
+        },
+        {
+          "text": "中秋",
+          "is_bold": false,
+          "phonetic": "zhōng qiū"
+        },
+        {
+          "text": "转眼",
+          "is_bold": false,
+          "phonetic": "zhuǎn yǎn"
+        },
+        {
+          "text": "团圆",
+          "is_bold": false,
+          "phonetic": "tuán yuán"
+        },
+        {
+          "text": "甲",
+          "is_bold": true,
+          "phonetic": "jiǎ"
+        },
+        {
+          "text": "骨",
+          "is_bold": true,
+          "phonetic": "gǔ"
+        },
+        {
+          "text": "觉",
+          "is_bold": true,
+          "phonetic": "jué"
+        },
+        {
+          "text": "品",
+          "is_bold": true,
+          "phonetic": "pǐn"
+        },
+        {
+          "text": "钱",
+          "is_bold": true,
+          "phonetic": "qián"
+        },
+        {
+          "text": "币",
+          "is_bold": true,
+          "phonetic": "bì"
+        },
+        {
+          "text": "与",
+          "is_bold": true,
+          "phonetic": "yǔ"
+        },
+        {
+          "text": "财",
+          "is_bold": true,
+          "phonetic": "cái"
+        },
+        {
+          "text": "故事",
+          "is_bold": false,
+          "phonetic": "gù shi"
+        },
+        {
+          "text": "生活",
+          "is_bold": false,
+          "phonetic": "shēng huó"
+        },
+        {
+          "text": "甲骨文",
+          "is_bold": false,
+          "phonetic": "jiǎ gǔ wén"
+        },
+        {
+          "text": "样子",
+          "is_bold": false,
+          "phonetic": "yàng zi"
+        },
+        {
+          "text": "钱币",
+          "is_bold": false,
+          "phonetic": "qián bì"
+        },
+        {
+          "text": "钱财",
+          "is_bold": false,
+          "phonetic": "qián cái"
+        },
+        {
+          "text": "有关",
+          "is_bold": false,
+          "phonetic": "yǒu guān"
+        },
+        {
+          "text": "食",
+          "is_bold": true,
+          "phonetic": "shí"
+        },
+        {
+          "text": "茄",
+          "is_bold": true,
+          "phonetic": "qié"
+        },
+        {
+          "text": "烤",
+          "is_bold": true,
+          "phonetic": "kǎo"
+        },
+        {
+          "text": "鸭",
+          "is_bold": true,
+          "phonetic": "yā"
+        },
+        {
+          "text": "煮",
+          "is_bold": true,
+          "phonetic": "zhǔ"
+        },
+        {
+          "text": "鸡",
+          "is_bold": true,
+          "phonetic": "jī"
+        },
+        {
+          "text": "蛋",
+          "is_bold": true,
+          "phonetic": "dàn"
+        },
+        {
+          "text": "饭",
+          "is_bold": true,
+          "phonetic": "fàn"
+        },
+        {
+          "text": "美食",
+          "is_bold": false,
+          "phonetic": "měi shí"
+        },
+        {
+          "text": "茄子",
+          "is_bold": false,
+          "phonetic": "qié zi"
+        },
+        {
+          "text": "烤鸭",
+          "is_bold": false,
+          "phonetic": "kǎo yā"
+        },
+        {
+          "text": "水煮鱼",
+          "is_bold": false,
+          "phonetic": "shuǐ zhǔ yú"
+        },
+        {
+          "text": "羊肉",
+          "is_bold": false,
+          "phonetic": "yáng ròu"
+        },
+        {
+          "text": "蛋炒饭",
+          "is_bold": false,
+          "phonetic": "dàn chǎo fàn"
+        },
+        {
+          "text": "辣",
+          "is_bold": true,
+          "phonetic": "là"
+        },
+        {
+          "text": "乎",
+          "is_bold": true,
+          "phonetic": "hū"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "name": "第四单元",
+      "order": 4,
+      "words": [
+        {
+          "text": "梦",
+          "is_bold": true,
+          "phonetic": "mèng"
+        },
+        {
+          "text": "硬",
+          "is_bold": true,
+          "phonetic": "yìng"
+        },
+        {
+          "text": "铅",
+          "is_bold": true,
+          "phonetic": "qiān"
+        },
+        {
+          "text": "盒",
+          "is_bold": true,
+          "phonetic": "hé"
+        },
+        {
+          "text": "森",
+          "is_bold": true,
+          "phonetic": "sēn"
+        },
+        {
+          "text": "结",
+          "is_bold": true,
+          "phonetic": "jiē"
+        },
+        {
+          "text": "苹",
+          "is_bold": true,
+          "phonetic": "píng"
+        },
+        {
+          "text": "精",
+          "is_bold": true,
+          "phonetic": "jīng"
+        },
+        {
+          "text": "灵",
+          "is_bold": true,
+          "phonetic": "líng"
+        },
+        {
+          "text": "流",
+          "is_bold": true,
+          "phonetic": "liú"
+        },
+        {
+          "text": "彩色",
+          "is_bold": false,
+          "phonetic": "cǎi sè"
+        },
+        {
+          "text": "铅笔盒",
+          "is_bold": false,
+          "phonetic": "qiān bǐ hé"
+        },
+        {
+          "text": "森林",
+          "is_bold": false,
+          "phonetic": "sēn lín"
+        },
+        {
+          "text": "雪松",
+          "is_bold": false,
+          "phonetic": "xuě sōng"
+        },
+        {
+          "text": "歌声",
+          "is_bold": false,
+          "phonetic": "gē shēng"
+        },
+        {
+          "text": "苹果",
+          "is_bold": false,
+          "phonetic": "píng guǒ"
+        },
+        {
+          "text": "精灵",
+          "is_bold": false,
+          "phonetic": "jīng líng"
+        },
+        {
+          "text": "季节",
+          "is_bold": false,
+          "phonetic": "jì jié"
+        },
+        {
+          "text": "流动",
+          "is_bold": false,
+          "phonetic": "liú dòng"
+        },
+        {
+          "text": "匹",
+          "is_bold": true,
+          "phonetic": "pǐ"
+        },
+        {
+          "text": "妹",
+          "is_bold": true,
+          "phonetic": "mèi"
+        },
+        {
+          "text": "波",
+          "is_bold": true,
+          "phonetic": "bō"
+        },
+        {
+          "text": "纹",
+          "is_bold": true,
+          "phonetic": "wén"
+        },
+        {
+          "text": "恋",
+          "is_bold": true,
+          "phonetic": "liàn"
+        },
+        {
+          "text": "舍",
+          "is_bold": true,
+          "phonetic": "shě"
+        },
+        {
+          "text": "求",
+          "is_bold": true,
+          "phonetic": "qiú"
+        },
+        {
+          "text": "奔",
+          "is_bold": true,
+          "phonetic": "bēn"
+        },
+        {
+          "text": "出色",
+          "is_bold": false,
+          "phonetic": "chū sè"
+        },
+        {
+          "text": "妹妹",
+          "is_bold": false,
+          "phonetic": "mèi mei"
+        },
+        {
+          "text": "碧绿",
+          "is_bold": false,
+          "phonetic": "bì lǜ"
+        },
+        {
+          "text": "波纹",
+          "is_bold": false,
+          "phonetic": "bō wén"
+        },
+        {
+          "text": "恋恋不舍",
+          "is_bold": false,
+          "phonetic": "liàn liàn bù shě"
+        },
+        {
+          "text": "柳树",
+          "is_bold": false,
+          "phonetic": "liǔ shù"
+        },
+        {
+          "text": "枝条",
+          "is_bold": false,
+          "phonetic": "zhī tiáo"
+        },
+        {
+          "text": "不时",
+          "is_bold": false,
+          "phonetic": "bù shí"
+        },
+        {
+          "text": "旁",
+          "is_bold": true,
+          "phonetic": "páng"
+        },
+        {
+          "text": "阿",
+          "is_bold": true,
+          "phonetic": "ā"
+        },
+        {
+          "text": "姨",
+          "is_bold": true,
+          "phonetic": "yí"
+        },
+        {
+          "text": "弟",
+          "is_bold": true,
+          "phonetic": "dì"
+        },
+        {
+          "text": "便",
+          "is_bold": true,
+          "phonetic": "biàn"
+        },
+        {
+          "text": "教",
+          "is_bold": true,
+          "phonetic": "jiāo"
+        },
+        {
+          "text": "拼",
+          "is_bold": true,
+          "phonetic": "pīn"
+        },
+        {
+          "text": "音",
+          "is_bold": true,
+          "phonetic": "yīn"
+        },
+        {
+          "text": "绿色",
+          "is_bold": false,
+          "phonetic": "lǜ sè"
+        },
+        {
+          "text": "一直",
+          "is_bold": false,
+          "phonetic": "yī zhí"
+        },
+        {
+          "text": "说话",
+          "is_bold": false,
+          "phonetic": "shuō huà"
+        },
+        {
+          "text": "童话",
+          "is_bold": false,
+          "phonetic": "tóng huà"
+        },
+        {
+          "text": "阿姨",
+          "is_bold": false,
+          "phonetic": "ā yí"
+        },
+        {
+          "text": "发现",
+          "is_bold": false,
+          "phonetic": "fā xiàn"
+        },
+        {
+          "text": "弟弟",
+          "is_bold": false,
+          "phonetic": "dì di"
+        },
+        {
+          "text": "发明",
+          "is_bold": false,
+          "phonetic": "fā míng"
+        },
+        {
+          "text": "拼音",
+          "is_bold": false,
+          "phonetic": "pīn yīn"
+        },
+        {
+          "text": "字母",
+          "is_bold": false,
+          "phonetic": "zì mǔ"
+        },
+        {
+          "text": "上升",
+          "is_bold": false,
+          "phonetic": "shàng shēng"
+        },
+        {
+          "text": "坦",
+          "is_bold": true,
+          "phonetic": "tǎn"
+        },
+        {
+          "text": "克",
+          "is_bold": true,
+          "phonetic": "kè"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "name": "第五单元",
+      "order": 5,
+      "words": [
+        {
+          "text": "亡",
+          "is_bold": true,
+          "phonetic": "wáng"
+        },
+        {
+          "text": "补",
+          "is_bold": true,
+          "phonetic": "bǔ"
+        },
+        {
+          "text": "牢",
+          "is_bold": true,
+          "phonetic": "láo"
+        },
+        {
+          "text": "劝",
+          "is_bold": true,
+          "phonetic": "quàn"
+        },
+        {
+          "text": "丢",
+          "is_bold": true,
+          "phonetic": "diū"
+        },
+        {
+          "text": "助",
+          "is_bold": true,
+          "phonetic": "zhù"
+        },
+        {
+          "text": "坏",
+          "is_bold": true,
+          "phonetic": "huài"
+        },
+        {
+          "text": "死",
+          "is_bold": true,
+          "phonetic": "sǐ"
+        },
+        {
+          "text": "亡羊补牢",
+          "is_bold": false,
+          "phonetic": "wáng yáng bǔ láo"
+        },
+        {
+          "text": "劝告",
+          "is_bold": false,
+          "phonetic": "quàn gào"
+        },
+        {
+          "text": "禾苗",
+          "is_bold": false,
+          "phonetic": "hé miáo"
+        },
+        {
+          "text": "力气",
+          "is_bold": false,
+          "phonetic": "lì qi"
+        },
+        {
+          "text": "明白",
+          "is_bold": false,
+          "phonetic": "míng bai"
+        },
+        {
+          "text": "室",
+          "is_bold": true,
+          "phonetic": "shì"
+        },
+        {
+          "text": "排",
+          "is_bold": true,
+          "phonetic": "pái"
+        },
+        {
+          "text": "而",
+          "is_bold": true,
+          "phonetic": "ér"
+        },
+        {
+          "text": "实",
+          "is_bold": true,
+          "phonetic": "shí"
+        },
+        {
+          "text": "候",
+          "is_bold": true,
+          "phonetic": "hòu"
+        },
+        {
+          "text": "班",
+          "is_bold": true,
+          "phonetic": "bān"
+        },
+        {
+          "text": "哈",
+          "is_bold": true,
+          "phonetic": "hā"
+        },
+        {
+          "text": "举",
+          "is_bold": true,
+          "phonetic": "jǔ"
+        },
+        {
+          "text": "杨桃",
+          "is_bold": false,
+          "phonetic": "yáng táo"
+        },
+        {
+          "text": "图画",
+          "is_bold": false,
+          "phonetic": "tú huà"
+        },
+        {
+          "text": "讲桌",
+          "is_bold": false,
+          "phonetic": "jiǎng zhuō"
+        },
+        {
+          "text": "座位",
+          "is_bold": false,
+          "phonetic": "zuò wèi"
+        },
+        {
+          "text": "教室",
+          "is_bold": false,
+          "phonetic": "jiào shì"
+        },
+        {
+          "text": "老老实实",
+          "is_bold": false,
+          "phonetic": "lǎo lǎo shí shí"
+        },
+        {
+          "text": "时候",
+          "is_bold": false,
+          "phonetic": "shí hou"
+        },
+        {
+          "text": "哈哈大笑",
+          "is_bold": false,
+          "phonetic": "hā hā dà xiào"
+        },
+        {
+          "text": "五角星",
+          "is_bold": false,
+          "phonetic": "wǔ jiǎo xīng"
+        },
+        {
+          "text": "画纸",
+          "is_bold": false,
+          "phonetic": "huà zhǐ"
+        },
+        {
+          "text": "神情",
+          "is_bold": false,
+          "phonetic": "shén qíng"
+        },
+        {
+          "text": "愿",
+          "is_bold": true,
+          "phonetic": "yuàn"
+        },
+        {
+          "text": "意",
+          "is_bold": true,
+          "phonetic": "yì"
+        },
+        {
+          "text": "麦",
+          "is_bold": true,
+          "phonetic": "mài"
+        },
+        {
+          "text": "伯",
+          "is_bold": true,
+          "phonetic": "bó"
+        },
+        {
+          "text": "刻",
+          "is_bold": true,
+          "phonetic": "kè"
+        },
+        {
+          "text": "突",
+          "is_bold": true,
+          "phonetic": "tū"
+        },
+        {
+          "text": "然",
+          "is_bold": true,
+          "phonetic": "rán"
+        },
+        {
+          "text": "掉",
+          "is_bold": true,
+          "phonetic": "diào"
+        },
+        {
+          "text": "愿意",
+          "is_bold": false,
+          "phonetic": "yuàn yì"
+        },
+        {
+          "text": "飞快",
+          "is_bold": false,
+          "phonetic": "fēi kuài"
+        },
+        {
+          "text": "为难",
+          "is_bold": false,
+          "phonetic": "wéi nán"
+        },
+        {
+          "text": "伯伯",
+          "is_bold": false,
+          "phonetic": "bó bo"
+        },
+        {
+          "text": "立刻",
+          "is_bold": false,
+          "phonetic": "lì kè"
+        },
+        {
+          "text": "突然",
+          "is_bold": false,
+          "phonetic": "tū rán"
+        },
+        {
+          "text": "吃惊",
+          "is_bold": false,
+          "phonetic": "chī jīng"
+        },
+        {
+          "text": "认真",
+          "is_bold": false,
+          "phonetic": "rèn zhēn"
+        },
+        {
+          "text": "难为情",
+          "is_bold": false,
+          "phonetic": "nán wéi qíng"
+        },
+        {
+          "text": "商",
+          "is_bold": true,
+          "phonetic": "shāng"
+        },
+        {
+          "text": "厦",
+          "is_bold": true,
+          "phonetic": "shà"
+        },
+        {
+          "text": "洞",
+          "is_bold": true,
+          "phonetic": "dòng"
+        },
+        {
+          "text": "穴",
+          "is_bold": true,
+          "phonetic": "xué"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "name": "第六单元",
+      "order": 6,
+      "words": [
+        {
+          "text": "窗",
+          "is_bold": true,
+          "phonetic": "chuāng"
+        },
+        {
+          "text": "含",
+          "is_bold": true,
+          "phonetic": "hán"
+        },
+        {
+          "text": "岭",
+          "is_bold": true,
+          "phonetic": "lǐng"
+        },
+        {
+          "text": "泊",
+          "is_bold": true,
+          "phonetic": "bó"
+        },
+        {
+          "text": "吴",
+          "is_bold": true,
+          "phonetic": "wú"
+        },
+        {
+          "text": "净",
+          "is_bold": true,
+          "phonetic": "jìng"
+        },
+        {
+          "text": "莲",
+          "is_bold": true,
+          "phonetic": "lián"
+        },
+        {
+          "text": "映",
+          "is_bold": true,
+          "phonetic": "yìng"
+        },
+        {
+          "text": "乌",
+          "is_bold": true,
+          "phonetic": "wū"
+        },
+        {
+          "text": "黑",
+          "is_bold": true,
+          "phonetic": "hēi"
+        },
+        {
+          "text": "沉",
+          "is_bold": true,
+          "phonetic": "chén"
+        },
+        {
+          "text": "压",
+          "is_bold": true,
+          "phonetic": "yā"
+        },
+        {
+          "text": "响",
+          "is_bold": true,
+          "phonetic": "xiǎng"
+        },
+        {
+          "text": "新",
+          "is_bold": true,
+          "phonetic": "xīn"
+        },
+        {
+          "text": "迎",
+          "is_bold": true,
+          "phonetic": "yíng"
+        },
+        {
+          "text": "扑",
+          "is_bold": true,
+          "phonetic": "pū"
+        },
+        {
+          "text": "雷雨",
+          "is_bold": false,
+          "phonetic": "léi yǔ"
+        },
+        {
+          "text": "乌云",
+          "is_bold": false,
+          "phonetic": "wū yún"
+        },
+        {
+          "text": "黑沉沉",
+          "is_bold": false,
+          "phonetic": "hēi chén chén"
+        },
+        {
+          "text": "闪电",
+          "is_bold": false,
+          "phonetic": "shǎn diàn"
+        },
+        {
+          "text": "雷声",
+          "is_bold": false,
+          "phonetic": "léi shēng"
+        },
+        {
+          "text": "窗户",
+          "is_bold": false,
+          "phonetic": "chuāng hu"
+        },
+        {
+          "text": "清新",
+          "is_bold": false,
+          "phonetic": "qīng xīn"
+        },
+        {
+          "text": "迎面",
+          "is_bold": false,
+          "phonetic": "yíng miàn"
+        },
+        {
+          "text": "指",
+          "is_bold": true,
+          "phonetic": "zhǐ"
+        },
+        {
+          "text": "南",
+          "is_bold": true,
+          "phonetic": "nán"
+        },
+        {
+          "text": "针",
+          "is_bold": true,
+          "phonetic": "zhēn"
+        },
+        {
+          "text": "帮",
+          "is_bold": true,
+          "phonetic": "bāng"
+        },
+        {
+          "text": "忠",
+          "is_bold": true,
+          "phonetic": "zhōng"
+        },
+        {
+          "text": "导",
+          "is_bold": true,
+          "phonetic": "dǎo"
+        },
+        {
+          "text": "永",
+          "is_bold": true,
+          "phonetic": "yǒng"
+        },
+        {
+          "text": "夜",
+          "is_bold": true,
+          "phonetic": "yè"
+        },
+        {
+          "text": "特",
+          "is_bold": true,
+          "phonetic": "tè"
+        },
+        {
+          "text": "积",
+          "is_bold": true,
+          "phonetic": "jī"
+        },
+        {
+          "text": "野外",
+          "is_bold": false,
+          "phonetic": "yě wài"
+        },
+        {
+          "text": "天然",
+          "is_bold": false,
+          "phonetic": "tiān rán"
+        },
+        {
+          "text": "指南针",
+          "is_bold": false,
+          "phonetic": "zhǐ nán zhēn"
+        },
+        {
+          "text": "帮助",
+          "is_bold": false,
+          "phonetic": "bāng zhù"
+        },
+        {
+          "text": "方向",
+          "is_bold": false,
+          "phonetic": "fāng xiàng"
+        },
+        {
+          "text": "忠实",
+          "is_bold": false,
+          "phonetic": "zhōng shí"
+        },
+        {
+          "text": "向导",
+          "is_bold": false,
+          "phonetic": "xiàng dǎo"
+        },
+        {
+          "text": "指点",
+          "is_bold": false,
+          "phonetic": "zhǐ diǎn"
+        },
+        {
+          "text": "北极星",
+          "is_bold": false,
+          "phonetic": "běi jí xīng"
+        },
+        {
+          "text": "永远",
+          "is_bold": false,
+          "phonetic": "yǒng yuǎn"
+        },
+        {
+          "text": "黑夜",
+          "is_bold": false,
+          "phonetic": "hēi yè"
+        },
+        {
+          "text": "帮忙",
+          "is_bold": false,
+          "phonetic": "bāng máng"
+        },
+        {
+          "text": "特别",
+          "is_bold": false,
+          "phonetic": "tè bié"
+        },
+        {
+          "text": "积雪",
+          "is_bold": false,
+          "phonetic": "jī xuě"
+        },
+        {
+          "text": "航",
+          "is_bold": true,
+          "phonetic": "háng"
+        },
+        {
+          "text": "宇",
+          "is_bold": true,
+          "phonetic": "yǔ"
+        },
+        {
+          "text": "宙",
+          "is_bold": true,
+          "phonetic": "zhòu"
+        },
+        {
+          "text": "或",
+          "is_bold": true,
+          "phonetic": "huò"
+        },
+        {
+          "text": "浴",
+          "is_bold": true,
+          "phonetic": "yù"
+        },
+        {
+          "text": "桶",
+          "is_bold": true,
+          "phonetic": "tǒng"
+        },
+        {
+          "text": "航天员",
+          "is_bold": false,
+          "phonetic": "háng tiān yuán"
+        },
+        {
+          "text": "宇宙飞船",
+          "is_bold": false,
+          "phonetic": "yǔ zhòu fēi chuán"
+        },
+        {
+          "text": "空间站",
+          "is_bold": false,
+          "phonetic": "kōng jiān zhàn"
+        },
+        {
+          "text": "活动",
+          "is_bold": false,
+          "phonetic": "huó dòng"
+        },
+        {
+          "text": "主要",
+          "is_bold": false,
+          "phonetic": "zhǔ yào"
+        },
+        {
+          "text": "方便",
+          "is_bold": false,
+          "phonetic": "fāng biàn"
+        },
+        {
+          "text": "直接",
+          "is_bold": false,
+          "phonetic": "zhí jiē"
+        },
+        {
+          "text": "浴桶",
+          "is_bold": false,
+          "phonetic": "yù tǒng"
+        },
+        {
+          "text": "清理",
+          "is_bold": false,
+          "phonetic": "qīng lǐ"
+        },
+        {
+          "text": "实在",
+          "is_bold": false,
+          "phonetic": "shí zai"
+        },
+        {
+          "text": "通常",
+          "is_bold": false,
+          "phonetic": "tōng cháng"
+        },
+        {
+          "text": "馆",
+          "is_bold": true,
+          "phonetic": "guǎn"
+        },
+        {
+          "text": "所",
+          "is_bold": true,
+          "phonetic": "suǒ"
+        }
+      ]
+    },
+    {
+      "id": "unit-7",
+      "name": "第七单元",
+      "order": 7,
+      "words": [
+        {
+          "text": "扇",
+          "is_bold": true,
+          "phonetic": "shàn"
+        },
+        {
+          "text": "慢",
+          "is_bold": true,
+          "phonetic": "màn"
+        },
+        {
+          "text": "遇",
+          "is_bold": true,
+          "phonetic": "yù"
+        },
+        {
+          "text": "定",
+          "is_bold": true,
+          "phonetic": "dìng"
+        },
+        {
+          "text": "病",
+          "is_bold": true,
+          "phonetic": "bìng"
+        },
+        {
+          "text": "睡",
+          "is_bold": true,
+          "phonetic": "shuì"
+        },
+        {
+          "text": "根",
+          "is_bold": true,
+          "phonetic": "gēn"
+        },
+        {
+          "text": "痛",
+          "is_bold": true,
+          "phonetic": "tòng"
+        },
+        {
+          "text": "大象",
+          "is_bold": false,
+          "phonetic": "dà xiàng"
+        },
+        {
+          "text": "耳朵",
+          "is_bold": false,
+          "phonetic": "ěr duo"
+        },
+        {
+          "text": "扇子",
+          "is_bold": false,
+          "phonetic": "shàn zi"
+        },
+        {
+          "text": "似的",
+          "is_bold": false,
+          "phonetic": "shì de"
+        },
+        {
+          "text": "慢慢",
+          "is_bold": false,
+          "phonetic": "màn màn"
+        },
+        {
+          "text": "遇到",
+          "is_bold": false,
+          "phonetic": "yù dào"
+        },
+        {
+          "text": "一定",
+          "is_bold": false,
+          "phonetic": "yī dìng"
+        },
+        {
+          "text": "每天",
+          "is_bold": false,
+          "phonetic": "měi tiān"
+        },
+        {
+          "text": "睡觉",
+          "is_bold": false,
+          "phonetic": "shuì jiào"
+        },
+        {
+          "text": "经常",
+          "is_bold": false,
+          "phonetic": "jīng cháng"
+        },
+        {
+          "text": "人家",
+          "is_bold": false,
+          "phonetic": "rén jia"
+        },
+        {
+          "text": "店",
+          "is_bold": true,
+          "phonetic": "diàn"
+        },
+        {
+          "text": "决",
+          "is_bold": true,
+          "phonetic": "jué"
+        },
+        {
+          "text": "需",
+          "is_bold": true,
+          "phonetic": "xū"
+        },
+        {
+          "text": "付",
+          "is_bold": true,
+          "phonetic": "fù"
+        },
+        {
+          "text": "夫",
+          "is_bold": true,
+          "phonetic": "fū"
+        },
+        {
+          "text": "终",
+          "is_bold": true,
+          "phonetic": "zhōng"
+        },
+        {
+          "text": "期",
+          "is_bold": true,
+          "phonetic": "qī"
+        },
+        {
+          "text": "决定",
+          "is_bold": false,
+          "phonetic": "jué dìng"
+        },
+        {
+          "text": "商店",
+          "is_bold": false,
+          "phonetic": "shāng diàn"
+        },
+        {
+          "text": "河马",
+          "is_bold": false,
+          "phonetic": "hé mǎ"
+        },
+        {
+          "text": "工夫",
+          "is_bold": false,
+          "phonetic": "gōng fu"
+        },
+        {
+          "text": "终于",
+          "is_bold": false,
+          "phonetic": "zhōng yú"
+        },
+        {
+          "text": "星期",
+          "is_bold": false,
+          "phonetic": "xīng qī"
+        },
+        {
+          "text": "蛙",
+          "is_bold": true,
+          "phonetic": "wā"
+        },
+        {
+          "text": "卖",
+          "is_bold": true,
+          "phonetic": "mài"
+        },
+        {
+          "text": "搬",
+          "is_bold": true,
+          "phonetic": "bān"
+        },
+        {
+          "text": "倒",
+          "is_bold": true,
+          "phonetic": "dào"
+        },
+        {
+          "text": "泉",
+          "is_bold": true,
+          "phonetic": "quán"
+        },
+        {
+          "text": "砍",
+          "is_bold": true,
+          "phonetic": "kǎn"
+        },
+        {
+          "text": "破",
+          "is_bold": true,
+          "phonetic": "pò"
+        },
+        {
+          "text": "泳",
+          "is_bold": true,
+          "phonetic": "yǒng"
+        },
+        {
+          "text": "青蛙",
+          "is_bold": false,
+          "phonetic": "qīng wā"
+        },
+        {
+          "text": "野鸭",
+          "is_bold": false,
+          "phonetic": "yě yā"
+        },
+        {
+          "text": "泉水",
+          "is_bold": false,
+          "phonetic": "quán shuǐ"
+        },
+        {
+          "text": "花丛",
+          "is_bold": false,
+          "phonetic": "huā cóng"
+        },
+        {
+          "text": "尽情",
+          "is_bold": false,
+          "phonetic": "jìn qíng"
+        },
+        {
+          "text": "游泳",
+          "is_bold": false,
+          "phonetic": "yóu yǒng"
+        },
+        {
+          "text": "仿",
+          "is_bold": true,
+          "phonetic": "fǎng"
+        },
+        {
+          "text": "佛",
+          "is_bold": true,
+          "phonetic": "fú"
+        },
+        {
+          "text": "并",
+          "is_bold": true,
+          "phonetic": "bìng"
+        },
+        {
+          "text": "任",
+          "is_bold": true,
+          "phonetic": "rèn"
+        },
+        {
+          "text": "何",
+          "is_bold": true,
+          "phonetic": "hé"
+        },
+        {
+          "text": "纺",
+          "is_bold": true,
+          "phonetic": "fǎng"
+        },
+        {
+          "text": "织",
+          "is_bold": true,
+          "phonetic": "zhī"
+        },
+        {
+          "text": "迟",
+          "is_bold": true,
+          "phonetic": "chí"
+        },
+        {
+          "text": "新奇",
+          "is_bold": false,
+          "phonetic": "xīn qí"
+        },
+        {
+          "text": "目光",
+          "is_bold": false,
+          "phonetic": "mù guāng"
+        },
+        {
+          "text": "到处",
+          "is_bold": false,
+          "phonetic": "dào chù"
+        },
+        {
+          "text": "仿佛",
+          "is_bold": false,
+          "phonetic": "fǎng fú"
+        },
+        {
+          "text": "周游",
+          "is_bold": false,
+          "phonetic": "zhōu yóu"
+        },
+        {
+          "text": "任何",
+          "is_bold": false,
+          "phonetic": "rèn hé"
+        },
+        {
+          "text": "事情",
+          "is_bold": false,
+          "phonetic": "shì qing"
+        },
+        {
+          "text": "纺织",
+          "is_bold": false,
+          "phonetic": "fǎng zhī"
+        },
+        {
+          "text": "怎样",
+          "is_bold": false,
+          "phonetic": "zěn yàng"
+        },
+        {
+          "text": "以前",
+          "is_bold": false,
+          "phonetic": "yǐ qián"
+        },
+        {
+          "text": "灵巧",
+          "is_bold": false,
+          "phonetic": "líng qiǎo"
+        },
+        {
+          "text": "色彩",
+          "is_bold": false,
+          "phonetic": "sè cǎi"
+        },
+        {
+          "text": "花纹",
+          "is_bold": false,
+          "phonetic": "huā wén"
+        },
+        {
+          "text": "校",
+          "is_bold": true,
+          "phonetic": "xiào"
+        },
+        {
+          "text": "内",
+          "is_bold": true,
+          "phonetic": "nèi"
+        }
+      ]
+    },
+    {
+      "id": "unit-8",
+      "name": "第八单元",
+      "order": 8,
+      "words": [
+        {
+          "text": "射",
+          "is_bold": true,
+          "phonetic": "shè"
+        },
+        {
+          "text": "最",
+          "is_bold": true,
+          "phonetic": "zuì"
+        },
+        {
+          "text": "始",
+          "is_bold": true,
+          "phonetic": "shǐ"
+        },
+        {
+          "text": "换",
+          "is_bold": true,
+          "phonetic": "huàn"
+        },
+        {
+          "text": "值",
+          "is_bold": true,
+          "phonetic": "zhí"
+        },
+        {
+          "text": "弓",
+          "is_bold": true,
+          "phonetic": "gōng"
+        },
+        {
+          "text": "炎",
+          "is_bold": true,
+          "phonetic": "yán"
+        },
+        {
+          "text": "此",
+          "is_bold": true,
+          "phonetic": "cǐ"
+        },
+        {
+          "text": "开始",
+          "is_bold": false,
+          "phonetic": "kāi shǐ"
+        },
+        {
+          "text": "光明",
+          "is_bold": false,
+          "phonetic": "guāng míng"
+        },
+        {
+          "text": "值日",
+          "is_bold": false,
+          "phonetic": "zhí rì"
+        },
+        {
+          "text": "决心",
+          "is_bold": false,
+          "phonetic": "jué xīn"
+        },
+        {
+          "text": "最后",
+          "is_bold": false,
+          "phonetic": "zuì hòu"
+        },
+        {
+          "text": "从此",
+          "is_bold": false,
+          "phonetic": "cóng cǐ"
+        },
+        {
+          "text": "欢唱",
+          "is_bold": false,
+          "phonetic": "huān chàng"
+        },
+        {
+          "text": "生机",
+          "is_bold": false,
+          "phonetic": "shēng jī"
+        },
+        {
+          "text": "忽",
+          "is_bold": true,
+          "phonetic": "hū"
+        },
+        {
+          "text": "件",
+          "is_bold": true,
+          "phonetic": "jiàn"
+        },
+        {
+          "text": "启",
+          "is_bold": true,
+          "phonetic": "qǐ"
+        },
+        {
+          "text": "召",
+          "is_bold": true,
+          "phonetic": "zhào"
+        },
+        {
+          "text": "众",
+          "is_bold": true,
+          "phonetic": "zhòng"
+        },
+        {
+          "text": "完",
+          "is_bold": true,
+          "phonetic": "wán"
+        },
+        {
+          "text": "却",
+          "is_bold": true,
+          "phonetic": "què"
+        },
+        {
+          "text": "供",
+          "is_bold": true,
+          "phonetic": "gōng"
+        },
+        {
+          "text": "传说",
+          "is_bold": false,
+          "phonetic": "chuán shuō"
+        },
+        {
+          "text": "首领",
+          "is_bold": false,
+          "phonetic": "shǒu lǐng"
+        },
+        {
+          "text": "步行",
+          "is_bold": false,
+          "phonetic": "bù xíng"
+        },
+        {
+          "text": "忽然",
+          "is_bold": false,
+          "phonetic": "hū rán"
+        },
+        {
+          "text": "启发",
+          "is_bold": false,
+          "phonetic": "qǐ fā"
+        },
+        {
+          "text": "搬运",
+          "is_bold": false,
+          "phonetic": "bān yùn"
+        },
+        {
+          "text": "号召",
+          "is_bold": false,
+          "phonetic": "hào zhào"
+        },
+        {
+          "text": "民众",
+          "is_bold": false,
+          "phonetic": "mín zhòng"
+        },
+        {
+          "text": "自由",
+          "is_bold": false,
+          "phonetic": "zì yóu"
+        },
+        {
+          "text": "道理",
+          "is_bold": false,
+          "phonetic": "dào li"
+        },
+        {
+          "text": "根本",
+          "is_bold": false,
+          "phonetic": "gēn běn"
+        },
+        {
+          "text": "果然",
+          "is_bold": false,
+          "phonetic": "guǒ rán"
+        },
+        {
+          "text": "提供",
+          "is_bold": false,
+          "phonetic": "tí gōng"
+        },
+        {
+          "text": "便利",
+          "is_bold": false,
+          "phonetic": "biàn lì"
+        },
+        {
+          "text": "治",
+          "is_bold": true,
+          "phonetic": "zhì"
+        },
+        {
+          "text": "洪",
+          "is_bold": true,
+          "phonetic": "hóng"
+        },
+        {
+          "text": "姓",
+          "is_bold": true,
+          "phonetic": "xìng"
+        },
+        {
+          "text": "带",
+          "is_bold": true,
+          "phonetic": "dài"
+        },
+        {
+          "text": "必",
+          "is_bold": true,
+          "phonetic": "bì"
+        },
+        {
+          "text": "须",
+          "is_bold": true,
+          "phonetic": "xū"
+        },
+        {
+          "text": "仍",
+          "is_bold": true,
+          "phonetic": "réng"
+        },
+        {
+          "text": "继",
+          "is_bold": true,
+          "phonetic": "jì"
+        },
+        {
+          "text": "续",
+          "is_bold": true,
+          "phonetic": "xù"
+        },
+        {
+          "text": "业",
+          "is_bold": true,
+          "phonetic": "yè"
+        },
+        {
+          "text": "洪水",
+          "is_bold": false,
+          "phonetic": "hóng shuǐ"
+        },
+        {
+          "text": "痛苦",
+          "is_bold": false,
+          "phonetic": "tòng kǔ"
+        },
+        {
+          "text": "百姓",
+          "is_bold": false,
+          "phonetic": "bǎi xìng"
+        },
+        {
+          "text": "必须",
+          "is_bold": false,
+          "phonetic": "bì xū"
+        },
+        {
+          "text": "反而",
+          "is_bold": false,
+          "phonetic": "fǎn ér"
+        },
+        {
+          "text": "仍然",
+          "is_bold": false,
+          "phonetic": "réng rán"
+        },
+        {
+          "text": "治服",
+          "is_bold": false,
+          "phonetic": "zhì fú"
+        },
+        {
+          "text": "继续",
+          "is_bold": false,
+          "phonetic": "jì xù"
+        },
+        {
+          "text": "采用",
+          "is_bold": false,
+          "phonetic": "cǎi yòng"
+        },
+        {
+          "text": "奔波",
+          "is_bold": false,
+          "phonetic": "bēn bō"
+        },
+        {
+          "text": "带领",
+          "is_bold": false,
+          "phonetic": "dài lǐng"
+        },
+        {
+          "text": "农业",
+          "is_bold": false,
+          "phonetic": "nóng yè"
+        },
+        {
+          "text": "安居乐业",
+          "is_bold": false,
+          "phonetic": "ān jū lè yè"
+        },
+        {
+          "text": "灿",
+          "is_bold": true,
+          "phonetic": "càn"
+        },
+        {
+          "text": "烂",
+          "is_bold": true,
+          "phonetic": "làn"
+        }
+      ]
+    }
+  ]
+}

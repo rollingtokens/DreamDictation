@@ -1,0 +1,862 @@
+{
+  "units": [
+    {
+      "id": "unit-1",
+      "name": "第一单元",
+      "order": 1,
+      "words": [
+        {
+          "text": "滔滔",
+          "is_bold": false,
+          "phonetic": "tāo tāo"
+        },
+        {
+          "text": "妖娆",
+          "is_bold": false,
+          "phonetic": "yāo ráo"
+        },
+        {
+          "text": "折腰",
+          "is_bold": false,
+          "phonetic": "zhé yāo"
+        },
+        {
+          "text": "风骚",
+          "is_bold": false,
+          "phonetic": "fēng sāo"
+        },
+        {
+          "text": "天骄",
+          "is_bold": false,
+          "phonetic": "tiān jiāo"
+        },
+        {
+          "text": "风流",
+          "is_bold": false,
+          "phonetic": "fēng liú"
+        },
+        {
+          "text": "谷穗",
+          "is_bold": false,
+          "phonetic": "gǔ suì"
+        },
+        {
+          "text": "宿营",
+          "is_bold": false,
+          "phonetic": "sù yíng"
+        },
+        {
+          "text": "海防",
+          "is_bold": false,
+          "phonetic": "hǎi fáng"
+        },
+        {
+          "text": "沉甸甸",
+          "is_bold": false,
+          "phonetic": "chén diàn diàn"
+        },
+        {
+          "text": "嘶哑",
+          "is_bold": false,
+          "phonetic": "sī yǎ"
+        },
+        {
+          "text": "汹涌",
+          "is_bold": false,
+          "phonetic": "xiōng yǒng"
+        },
+        {
+          "text": "黎明",
+          "is_bold": false,
+          "phonetic": "lí míng"
+        },
+        {
+          "text": "腐烂",
+          "is_bold": false,
+          "phonetic": "fǔ làn"
+        },
+        {
+          "text": "轻灵",
+          "is_bold": false,
+          "phonetic": "qīng líng"
+        },
+        {
+          "text": "娉婷",
+          "is_bold": false,
+          "phonetic": "pīng tíng"
+        },
+        {
+          "text": "鲜妍",
+          "is_bold": false,
+          "phonetic": "xiān yán"
+        },
+        {
+          "text": "冠冕",
+          "is_bold": false,
+          "phonetic": "guān miǎn"
+        },
+        {
+          "text": "呢喃",
+          "is_bold": false,
+          "phonetic": "ní nán"
+        },
+        {
+          "text": "丰润",
+          "is_bold": false,
+          "phonetic": "fēng rùn"
+        },
+        {
+          "text": "沉醉",
+          "is_bold": false,
+          "phonetic": "chén zuì"
+        },
+        {
+          "text": "忧戚",
+          "is_bold": false,
+          "phonetic": "yōu qī"
+        },
+        {
+          "text": "勃发",
+          "is_bold": false,
+          "phonetic": "bó fā"
+        },
+        {
+          "text": "飘逸",
+          "is_bold": false,
+          "phonetic": "piāo yì"
+        },
+        {
+          "text": "漫游",
+          "is_bold": false,
+          "phonetic": "màn yóu"
+        },
+        {
+          "text": "流盼",
+          "is_bold": false,
+          "phonetic": "liú pàn"
+        },
+        {
+          "text": "摇曳",
+          "is_bold": false,
+          "phonetic": "yáo yè"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "name": "第二单元",
+      "order": 2,
+      "words": [
+        {
+          "text": "贤良",
+          "is_bold": false,
+          "phonetic": "xián liáng"
+        },
+        {
+          "text": "弘扬",
+          "is_bold": false,
+          "phonetic": "hóng yáng"
+        },
+        {
+          "text": "铸魂",
+          "is_bold": false,
+          "phonetic": "zhù hún"
+        },
+        {
+          "text": "挖掘",
+          "is_bold": false,
+          "phonetic": "wā jué"
+        },
+        {
+          "text": "积淀",
+          "is_bold": false,
+          "phonetic": "jī diàn"
+        },
+        {
+          "text": "底蕴",
+          "is_bold": false,
+          "phonetic": "dǐ yùn"
+        },
+        {
+          "text": "精髓",
+          "is_bold": false,
+          "phonetic": "jīng suǐ"
+        },
+        {
+          "text": "呵护",
+          "is_bold": false,
+          "phonetic": "hē hù"
+        },
+        {
+          "text": "干涸",
+          "is_bold": false,
+          "phonetic": "gān hé"
+        },
+        {
+          "text": "坚持不懈",
+          "is_bold": false,
+          "phonetic": "jiān chí bù xiè"
+        },
+        {
+          "text": "心无旁骛",
+          "is_bold": false,
+          "phonetic": "xīn wú páng wù"
+        },
+        {
+          "text": "匡时济世",
+          "is_bold": false,
+          "phonetic": "kuāng shí jì shì"
+        },
+        {
+          "text": "知行合一",
+          "is_bold": false,
+          "phonetic": "zhī xíng hé yī"
+        },
+        {
+          "text": "搽",
+          "is_bold": false,
+          "phonetic": "chá"
+        },
+        {
+          "text": "玄虚",
+          "is_bold": false,
+          "phonetic": "xuán xū"
+        },
+        {
+          "text": "渺茫",
+          "is_bold": false,
+          "phonetic": "miǎo máng"
+        },
+        {
+          "text": "麻醉",
+          "is_bold": false,
+          "phonetic": "má zuì"
+        },
+        {
+          "text": "摧残",
+          "is_bold": false,
+          "phonetic": "cuī cán"
+        },
+        {
+          "text": "诓骗",
+          "is_bold": false,
+          "phonetic": "kuāng piàn"
+        },
+        {
+          "text": "怀古伤今",
+          "is_bold": false,
+          "phonetic": "huái gǔ shāng jīn"
+        },
+        {
+          "text": "埋头苦干",
+          "is_bold": false,
+          "phonetic": "mái tóu kǔ gàn"
+        },
+        {
+          "text": "舍身求法",
+          "is_bold": false,
+          "phonetic": "shě shēn qiú fǎ"
+        },
+        {
+          "text": "前仆后继",
+          "is_bold": false,
+          "phonetic": "qián pū hòu jì"
+        },
+        {
+          "text": "自欺欺人",
+          "is_bold": false,
+          "phonetic": "zì qī qī rén"
+        },
+        {
+          "text": "不足为据",
+          "is_bold": false,
+          "phonetic": "bù zú wéi jù"
+        },
+        {
+          "text": "拘囚",
+          "is_bold": false,
+          "phonetic": "jū qiú"
+        },
+        {
+          "text": "高官厚禄",
+          "is_bold": false,
+          "phonetic": "gāo guān hòu lù"
+        },
+        {
+          "text": "嗟来之食",
+          "is_bold": false,
+          "phonetic": "jiē lái zhī shí"
+        },
+        {
+          "text": "中伤",
+          "is_bold": false,
+          "phonetic": "zhòng shāng"
+        },
+        {
+          "text": "遁词",
+          "is_bold": false,
+          "phonetic": "dùn cí"
+        },
+        {
+          "text": "鲁钝",
+          "is_bold": false,
+          "phonetic": "lǔ dùn"
+        },
+        {
+          "text": "懦夫",
+          "is_bold": false,
+          "phonetic": "nuò fū"
+        },
+        {
+          "text": "豢养",
+          "is_bold": false,
+          "phonetic": "huàn yǎng"
+        },
+        {
+          "text": "灌溉",
+          "is_bold": false,
+          "phonetic": "guàn gài"
+        },
+        {
+          "text": "画龙点睛",
+          "is_bold": false,
+          "phonetic": "huà lóng diǎn jīng"
+        },
+        {
+          "text": "自暴自弃",
+          "is_bold": false,
+          "phonetic": "zì bào zì qì"
+        },
+        {
+          "text": "山穷水尽",
+          "is_bold": false,
+          "phonetic": "shān qióng shuǐ jìn"
+        },
+        {
+          "text": "走投无路",
+          "is_bold": false,
+          "phonetic": "zǒu tóu wú lù"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "name": "第四单元",
+      "order": 4,
+      "words": [
+        {
+          "text": "阴晦",
+          "is_bold": false,
+          "phonetic": "yīn huì"
+        },
+        {
+          "text": "萧索",
+          "is_bold": false,
+          "phonetic": "xiāo suǒ"
+        },
+        {
+          "text": "祭祀",
+          "is_bold": false,
+          "phonetic": "jì sì"
+        },
+        {
+          "text": "伶俐",
+          "is_bold": false,
+          "phonetic": "líng lì"
+        },
+        {
+          "text": "愕然",
+          "is_bold": false,
+          "phonetic": "è rán"
+        },
+        {
+          "text": "鄙夷",
+          "is_bold": false,
+          "phonetic": "bǐ yí"
+        },
+        {
+          "text": "嗤笑",
+          "is_bold": false,
+          "phonetic": "chī xiào"
+        },
+        {
+          "text": "应酬",
+          "is_bold": false,
+          "phonetic": "yìng chóu"
+        },
+        {
+          "text": "世面",
+          "is_bold": false,
+          "phonetic": "shì miàn"
+        },
+        {
+          "text": "惘然",
+          "is_bold": false,
+          "phonetic": "wǎng rán"
+        },
+        {
+          "text": "隔膜",
+          "is_bold": false,
+          "phonetic": "gé mó"
+        },
+        {
+          "text": "恣睢",
+          "is_bold": false,
+          "phonetic": "zì suī"
+        },
+        {
+          "text": "拮据",
+          "is_bold": false,
+          "phonetic": "jié jū"
+        },
+        {
+          "text": "栈桥",
+          "is_bold": false,
+          "phonetic": "zhàn qiáo"
+        },
+        {
+          "text": "糟蹋",
+          "is_bold": false,
+          "phonetic": "zāo tà"
+        },
+        {
+          "text": "别墅",
+          "is_bold": false,
+          "phonetic": "bié shù"
+        },
+        {
+          "text": "褴褛",
+          "is_bold": false,
+          "phonetic": "lán lǚ"
+        },
+        {
+          "text": "女婿",
+          "is_bold": false,
+          "phonetic": "nǚ xù"
+        },
+        {
+          "text": "端详",
+          "is_bold": false,
+          "phonetic": "duān xiáng"
+        },
+        {
+          "text": "恭维",
+          "is_bold": false,
+          "phonetic": "gōng wéi"
+        },
+        {
+          "text": "阔绰",
+          "is_bold": false,
+          "phonetic": "kuò chuò"
+        },
+        {
+          "text": "煞白",
+          "is_bold": false,
+          "phonetic": "shà bái"
+        },
+        {
+          "text": "嘟囔",
+          "is_bold": false,
+          "phonetic": "dū nāng"
+        },
+        {
+          "text": "与日俱增",
+          "is_bold": false,
+          "phonetic": "yǔ rì jù zēng"
+        },
+        {
+          "text": "十拿九稳",
+          "is_bold": false,
+          "phonetic": "shí ná jiǔ wěn"
+        },
+        {
+          "text": "郑重其事",
+          "is_bold": false,
+          "phonetic": "zhèng zhòng qí shì"
+        },
+        {
+          "text": "茬",
+          "is_bold": false,
+          "phonetic": "chá"
+        },
+        {
+          "text": "抠",
+          "is_bold": false,
+          "phonetic": "kōu"
+        },
+        {
+          "text": "家底",
+          "is_bold": false,
+          "phonetic": "jiā dǐ"
+        },
+        {
+          "text": "觅食",
+          "is_bold": false,
+          "phonetic": "mì shí"
+        },
+        {
+          "text": "嬉闹",
+          "is_bold": false,
+          "phonetic": "xī nào"
+        },
+        {
+          "text": "空旷",
+          "is_bold": false,
+          "phonetic": "kōng kuàng"
+        },
+        {
+          "text": "撩逗",
+          "is_bold": false,
+          "phonetic": "liáo dòu"
+        },
+        {
+          "text": "炊烟",
+          "is_bold": false,
+          "phonetic": "chuī yān"
+        },
+        {
+          "text": "乖巧",
+          "is_bold": false,
+          "phonetic": "guāi qiǎo"
+        },
+        {
+          "text": "掺杂",
+          "is_bold": false,
+          "phonetic": "càn zá"
+        },
+        {
+          "text": "驱除",
+          "is_bold": false,
+          "phonetic": "qū chú"
+        },
+        {
+          "text": "镰刀",
+          "is_bold": false,
+          "phonetic": "lián dāo"
+        },
+        {
+          "text": "温顺",
+          "is_bold": false,
+          "phonetic": "wēn shùn"
+        },
+        {
+          "text": "重叠",
+          "is_bold": false,
+          "phonetic": "chóng dié"
+        },
+        {
+          "text": "置之不理",
+          "is_bold": false,
+          "phonetic": "zhì zhī bù lǐ"
+        },
+        {
+          "text": "歇斯底里",
+          "is_bold": false,
+          "phonetic": "xiē sī dǐ lǐ"
+        },
+        {
+          "text": "鞍",
+          "is_bold": false,
+          "phonetic": "ān"
+        },
+        {
+          "text": "抡",
+          "is_bold": false,
+          "phonetic": "lūn"
+        },
+        {
+          "text": "烙",
+          "is_bold": false,
+          "phonetic": "lào"
+        },
+        {
+          "text": "烟囱",
+          "is_bold": false,
+          "phonetic": "yān cōng"
+        },
+        {
+          "text": "招架",
+          "is_bold": false,
+          "phonetic": "zhāo jià"
+        },
+        {
+          "text": "驾驭",
+          "is_bold": false,
+          "phonetic": "jià yù"
+        },
+        {
+          "text": "熏陶",
+          "is_bold": false,
+          "phonetic": "xūn táo"
+        },
+        {
+          "text": "隐匿",
+          "is_bold": false,
+          "phonetic": "yǐn nì"
+        },
+        {
+          "text": "憋闷",
+          "is_bold": false,
+          "phonetic": "biē mèn"
+        },
+        {
+          "text": "掂量",
+          "is_bold": false,
+          "phonetic": "diān liáng"
+        },
+        {
+          "text": "礼聘",
+          "is_bold": false,
+          "phonetic": "lǐ pìn"
+        },
+        {
+          "text": "一气呵成",
+          "is_bold": false,
+          "phonetic": "yī qì hē chéng"
+        },
+        {
+          "text": "不知好歹",
+          "is_bold": false,
+          "phonetic": "bù zhī hǎo dǎi"
+        },
+        {
+          "text": "妙手回春",
+          "is_bold": false,
+          "phonetic": "miào shǒu huí chūn"
+        },
+        {
+          "text": "两肋插刀",
+          "is_bold": false,
+          "phonetic": "liǎng lèi chā dāo"
+        },
+        {
+          "text": "如坐针毡",
+          "is_bold": false,
+          "phonetic": "rú zuò zhēn zhān"
+        },
+        {
+          "text": "天伦之乐",
+          "is_bold": false,
+          "phonetic": "tiān lún zhī lè"
+        },
+        {
+          "text": "望眼欲穿",
+          "is_bold": false,
+          "phonetic": "wàng yǎn yù chuān"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "name": "第五单元",
+      "order": 5,
+      "words": [
+        {
+          "text": "通例",
+          "is_bold": false,
+          "phonetic": "tōng lì"
+        },
+        {
+          "text": "依葫芦画瓢",
+          "is_bold": false,
+          "phonetic": "yī hú lú huà piáo"
+        },
+        {
+          "text": "凶险",
+          "is_bold": false,
+          "phonetic": "xiōng xiǎn"
+        },
+        {
+          "text": "视察",
+          "is_bold": false,
+          "phonetic": "shì chá"
+        },
+        {
+          "text": "轻信",
+          "is_bold": false,
+          "phonetic": "qīng xìn"
+        },
+        {
+          "text": "虚妄",
+          "is_bold": false,
+          "phonetic": "xū wàng"
+        },
+        {
+          "text": "盲从",
+          "is_bold": false,
+          "phonetic": "máng cóng"
+        },
+        {
+          "text": "折扣",
+          "is_bold": false,
+          "phonetic": "zhé kòu"
+        },
+        {
+          "text": "流俗",
+          "is_bold": false,
+          "phonetic": "liú sú"
+        },
+        {
+          "text": "墨守",
+          "is_bold": false,
+          "phonetic": "mò shǒu"
+        },
+        {
+          "text": "停滞",
+          "is_bold": false,
+          "phonetic": "tíng zhì"
+        },
+        {
+          "text": "不攻自破",
+          "is_bold": false,
+          "phonetic": "bù gōng zì pò"
+        },
+        {
+          "text": "赞誉",
+          "is_bold": false,
+          "phonetic": "zàn yù"
+        },
+        {
+          "text": "恍若",
+          "is_bold": false,
+          "phonetic": "huǎng ruò"
+        },
+        {
+          "text": "绸缎",
+          "is_bold": false,
+          "phonetic": "chóu duàn"
+        },
+        {
+          "text": "琉璃",
+          "is_bold": false,
+          "phonetic": "liú lí"
+        },
+        {
+          "text": "惊骇",
+          "is_bold": false,
+          "phonetic": "jīng hài"
+        },
+        {
+          "text": "瞥见",
+          "is_bold": false,
+          "phonetic": "piē jiàn"
+        },
+        {
+          "text": "剪影",
+          "is_bold": false,
+          "phonetic": "jiǎn yǐng"
+        },
+        {
+          "text": "劫掠",
+          "is_bold": false,
+          "phonetic": "jié lüè"
+        },
+        {
+          "text": "赃物",
+          "is_bold": false,
+          "phonetic": "zāng wù"
+        },
+        {
+          "text": "荡然无存",
+          "is_bold": false,
+          "phonetic": "dàng rán wú cún"
+        },
+        {
+          "text": "富丽堂皇",
+          "is_bold": false,
+          "phonetic": "fù lì táng huáng"
+        },
+        {
+          "text": "丰功伟绩",
+          "is_bold": false,
+          "phonetic": "fēng gōng wěi jì"
+        },
+        {
+          "text": "广袤",
+          "is_bold": false,
+          "phonetic": "guǎng mào"
+        },
+        {
+          "text": "积攒",
+          "is_bold": false,
+          "phonetic": "jī zǎn"
+        },
+        {
+          "text": "宽宥",
+          "is_bold": false,
+          "phonetic": "kuān yòu"
+        },
+        {
+          "text": "游弋",
+          "is_bold": false,
+          "phonetic": "yóu yì"
+        },
+        {
+          "text": "困厄",
+          "is_bold": false,
+          "phonetic": "kùn è"
+        },
+        {
+          "text": "濡养",
+          "is_bold": false,
+          "phonetic": "rú yǎng"
+        },
+        {
+          "text": "麾下",
+          "is_bold": false,
+          "phonetic": "huī xià"
+        },
+        {
+          "text": "灰烬",
+          "is_bold": false,
+          "phonetic": "huī jìn"
+        },
+        {
+          "text": "自惭形秽",
+          "is_bold": false,
+          "phonetic": "zì cán xíng huì"
+        },
+        {
+          "text": "间不容发",
+          "is_bold": false,
+          "phonetic": "jiān bù róng fà"
+        },
+        {
+          "text": "金戈铁马",
+          "is_bold": false,
+          "phonetic": "jīn gē tiě mǎ"
+        },
+        {
+          "text": "形销骨立",
+          "is_bold": false,
+          "phonetic": "xíng xiāo gǔ lì"
+        },
+        {
+          "text": "抽丝剥茧",
+          "is_bold": false,
+          "phonetic": "chōu sī bō jiǎn"
+        },
+        {
+          "text": "鸠占鹊巢",
+          "is_bold": false,
+          "phonetic": "jiū zhàn què cháo"
+        },
+        {
+          "text": "李代桃僵",
+          "is_bold": false,
+          "phonetic": "lǐ dài táo jiāng"
+        },
+        {
+          "text": "相得益彰",
+          "is_bold": false,
+          "phonetic": "xiāng dé yì zhāng"
+        },
+        {
+          "text": "可望而不可即",
+          "is_bold": false,
+          "phonetic": "kě wàng ér bù kě jí"
+        }
+      ]
+    }
+  ]
+}
